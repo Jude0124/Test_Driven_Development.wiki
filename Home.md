@@ -12,14 +12,21 @@
 - 저자의 글
 
   M1. 테스트 주도 개발의 궁극적 목표
+
   M2. 테스트 주도 개발의 규칙
 
 - 1부 . 화폐 예제
+
   M3. 테스트 목록 만들기와 목록 추가
+
   M4. Green과 Refactoring의 차이
+
   M5. RED → Green → Refactoring VS RED → Refactoring
+
   M6. 불필요한 구현을 제거하는법
+
   M7. 거시적 설계 아이디어의 파편화
+
   M8. Delete Test
 
 저자의 글 
